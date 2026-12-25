@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FlowCard — Privacy Policy</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #0b1226;
+    --muted: #5b6478;
+    --accent: #1f5ee8;
+    --card: #f4f6fc;
+    --border: #e4e8f3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0a0f26;
+      --fg: #eaedf8;
+      --muted: #9aa4c0;
+      --accent: #2a8cff;
+      --card: #111735;
+      --border: #17204a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+  header {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 20px;
+    margin-bottom: 28px;
+  }
+  .brand {
+    font-weight: 900;
+    font-size: 28px;
+    letter-spacing: -0.02em;
+  }
+  .brand .flow { color: var(--accent); }
+  .brand .card { color: var(--fg); }
+  h1 {
+    font-size: 32px;
+    margin: 12px 0 4px;
+    letter-spacing: -0.02em;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0;
+  }
+  h2 {
+    font-size: 20px;
+    margin: 32px 0 8px;
+    letter-spacing: -0.01em;
+  }
+  p { margin: 10px 0; color: var(--fg); }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  .note {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px 18px;
+    margin: 20px 0;
+    color: var(--fg);
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 14px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><span class="flow">Flow</span><span class="card">Card</span></div>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: 25 December 2026</p>
+  </header>
+
+  <div class="note">
+    <strong>Short version.</strong> FlowCard is a private digital wallet.
+    Your ID scans and card details stay on your device. Nothing is sold,
+    shared, or sent to our servers. If you choose to turn on Google Drive
+    backup, an encrypted copy is stored in <em>your own</em> Drive and
+    nowhere else.
+  </div>
+
+  <h2>1. Who this policy is from</h2>
+  <p>
+    This policy explains how the FlowCard Android application
+    ("FlowCard", "the app", "we") handles information when you use it.
+    FlowCard is developed by Webxoo.
+  </p>
+
+  <h2>2. What FlowCard stores on your device</h2>
+  <p>FlowCard is designed to work entirely offline. When you add a card, we save the following on <strong>your device only</strong>:</p>
+  <ul>
+    <li>The card details you enter (title, holder name, number, issue and expiry dates, notes).</li>
+    <li>Scanned images of the front and back of the card.</li>
+    <li>Your preferences (theme, wallet layout, lock method, PIN hash).</li>
+    <li>The type of card (ID, driving licence, passport, etc.) and the color palette extracted from the scan.</li>
+  </ul>
+  <p>
+    All of this is kept inside the app's private storage. Other apps cannot
+    read it. If you uninstall FlowCard, this data is deleted with the app.
+  </p>
+
+  <h2>3. What we do <em>not</em> collect</h2>
+  <ul>
+    <li>We do not operate a FlowCard account system — there is no sign-up and no FlowCard servers for your data.</li>
+    <li>We do not include analytics, ad networks, crash trackers or third-party SDKs that profile you.</li>
+    <li>We do not collect your name, email, phone number or device identifiers.</li>
+    <li>We do not track your location.</li>
+  </ul>
+
+  <h2>4. Optional Google Drive backup</h2>
+  <p>
+    FlowCard can keep an encrypted backup of your wallet in your own
+    Google Drive. This is <strong>off by default</strong>. If you turn
+    it on in Settings → Backup &amp; sync:
+  </p>
+  <ul>
+    <li>You sign in with the Google account of your choice.</li>
+    <li>The backup is placed in a dedicated application folder inside <em>your</em> Drive, which only FlowCard can read.</li>
+    <li>Only your Google account has access to the backup. We do not have a copy of it and cannot read it.</li>
+    <li>Turning Drive sync off, or signing out, stops future backups. Deleting your card in FlowCard removes it from the next backup.</li>
+  </ul>
+  <p>
+    Your use of Google Drive is also covered by Google's own privacy
+    policy, available at
+    <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.
+  </p>
+
+  <h2>5. Camera and photo access</h2>
+  <p>
+    FlowCard uses the camera to scan your cards and, if you choose, the
+    photo picker to import an image you already have. Permission is
+    requested only when you tap one of those options. Scans are processed
+    on-device; they are never uploaded anywhere by FlowCard itself.
+  </p>
+
+  <h2>6. Biometrics and PIN</h2>
+  <p>
+    If you set a biometric lock, FlowCard uses Android's standard
+    biometric API to check with the operating system that you're the
+    right person — your fingerprint and face data stay on your device and
+    are never seen by the app. If you set a PIN, only a salted hash of it
+    is stored locally; the PIN itself is not.
+  </p>
+
+  <h2>7. Trash and deletion</h2>
+  <p>
+    When you delete a card, FlowCard moves it to the Trash and keeps it
+    for seven (7) days so you can recover it. After that window it is
+    permanently deleted along with its scanned images. You can also tap
+    "Delete forever" in Trash to remove it immediately.
+  </p>
+
+  <h2>8. Sharing a card</h2>
+  <p>
+    Any time you tap Share on a card or export your wallet as a PDF, the
+    file is created locally and handed to whichever app you pick (email,
+    messaging, etc.). What happens to it after that is governed by the
+    app you shared through.
+  </p>
+
+  <h2>9. Children</h2>
+  <p>
+    FlowCard is not directed at children under 13, and we do not knowingly
+    collect any information from children.
+  </p>
+
+  <h2>10. Changes to this policy</h2>
+  <p>
+    If this policy changes, we'll update the date at the top. Material
+    changes will be surfaced inside the app before they take effect.
+  </p>
+
+  <h2>11. Contact</h2>
+  <p>
+    If you have questions about this policy or how FlowCard handles your
+    data, contact Webxoo at
+    <a href="mailto:contact@webxoo.com">contact@webxoo.com</a>.
+  </p>
+
+  <footer>
+    &copy; 2026 Webxoo. FlowCard is developed by Webxoo.
+  </footer>
+</div>
+</body>
+</html>
